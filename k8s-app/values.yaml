@@ -6,7 +6,7 @@ database:
   dbHost: postgres
   dbPort: "5432"
 image:
-  repository: us-central1-docker.pkg.dev/i-agility-465314-p6/backend/test-app
-  tag: "287187540d4aed34793dbe6c21ed524bc73fa034"
+  repository: us-central1-docker.pkg.dev/brave-inn-477912-q1/terraform-artifact-repo/myapp
+  tag: latest
 pvcCapacity: 10Gi
 pvCapacity: 10Gi
