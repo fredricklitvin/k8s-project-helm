@@ -1,4 +1,4 @@
-namespace: default
+namespace: myapp
 database:
   dbUser: postgres
   dbPassword: mysecretpassword
