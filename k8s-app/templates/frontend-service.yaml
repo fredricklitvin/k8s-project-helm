@@ -4,11 +4,10 @@ metadata:
   name: {{ .Release.Name }}-frontend-service
   namespace: {{ .Values.namespace }}
 spec:
-  type: NodePort
+  type: LoadBalancer
   selector:
     app: frontend
   ports:
   - protocol: TCP
     port: 80
     targetPort: 80
-    nodePort: 30080
